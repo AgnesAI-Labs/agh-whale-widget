@@ -1,0 +1,60 @@
+{
+  "name": "agh-whale-widget",
+  "version": "0.4.3",
+  "description": "「小鲸鱼记账挂件」的知识与契约随包技能：DeepSeek 余额/今日已用/峰谷定价观测、逐轮消耗聚合、自定义泡泡模块与厂商余额/额度模板。",
+  "type": "module",
+  "license": "MIT",
+  "icon": "./icon.png",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    "icon.png"
+  ],
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MeteorNOX/DeepSeek-Balance-Whale-Widget"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "id": "ext:agh-whale-widget/main",
+        "inject": [
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "小鲸鱼记账挂件",
+          "summary": "DeepSeek 余额、今日已用、峰谷定价与逐轮消耗的观测契约，连同自定义泡泡模块和厂商余额/额度模板。",
+          "description": "注册 whale-widget 技能：说明余额观测（下降计消费、上升记调整）、逐轮 token 用量换算、工作日峰谷时段、泡泡模块类型与加权随机、以及 34 个厂商模板的余额/额度接口形态与字段路径。挂件自身的网页挂载与本地 HTTP 接口属于宿主 UI 面，本包不声明。",
+          "locales": {
+            "zh-CN": {
+              "displayName": "小鲸鱼记账挂件",
+              "summary": "DeepSeek 余额、今日已用、峰谷定价与逐轮消耗的观测契约，连同自定义泡泡模块和厂商余额/额度模板。",
+              "description": "注册 whale-widget 技能：说明余额观测（下降计消费、上升记调整）、逐轮 token 用量换算、工作日峰谷时段、泡泡模块类型与加权随机、以及 34 个厂商模板的余额/额度接口形态与字段路径。"
+            },
+            "en": {
+              "displayName": "Whale balance widget",
+              "summary": "Observation contracts for DeepSeek balance, today's spend, peak/off-peak pricing and per-turn cost, plus custom bubble modules and vendor balance/quota templates.",
+              "description": "Registers the whale-widget skill: balance observation (drops count as spend, increases as adjustments), per-turn token costing, weekday peak/off-peak windows, bubble module types with weighted random selection, and 34 vendor templates' balance/quota endpoints and field paths. The widget's own page mount and local HTTP endpoints belong to a host UI surface and are not declared here."
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "skills"
+    ],
+    "metadata": {
+      "displayName": "小鲸鱼记账挂件",
+      "summary": "DeepSeek 余额、今日已用、峰谷定价与逐轮消耗的观测契约，连同自定义泡泡模块和厂商余额/额度模板。",
+      "description": "注册 whale-widget 技能：说明余额观测、逐轮 token 用量换算、工作日峰谷时段、泡泡模块类型与加权随机、以及 34 个厂商模板的余额/额度接口形态与字段路径。"
+    }
+  }
+}

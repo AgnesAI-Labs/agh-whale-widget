@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "agh-whale-widget",
+  "version": "0.4.3",
+  "canonicalId": "npm:dsh-whale-widget@0.4.3",
+  "originRepo": "MeteorNOX/DeepSeek-Balance-Whale-Widget",
+  "sourceDigest": "sha256:48532a51ea0e3cf169032580980c5c5b7dd685ff183d7e987a7a3665989c988a",
+  "candidateDigest": "sha256:163261f400d2db57632df2704bd4784ba73df52dedf4dc441aa4886c4feb2d6d",
+  "updatedAt": "2026-12-17T14:59:29.818Z"
+}
